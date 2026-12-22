@@ -1,0 +1,5 @@
+# Normalize line endings across all text files
+* text=auto eol=lf
+
+# Keep config files as-is
+*.jsonc text=auto

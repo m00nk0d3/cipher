@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+out/
+dist/
+build/
+
+# Local model / runtime artifacts
+*.gguf
+*.onnx
+voice/
+runtime/
+
+# Python runtime
+.python-version
+uv.lock
+python_server/
+requirements.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Env
+.env
+.env.local
+
+# Test artifacts
+coverage/
+test-results/

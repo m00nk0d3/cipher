@@ -1,0 +1,20 @@
+{
+  "appId": "ai.m00nk0d3.cipher",
+  "productName": "Cipher",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "out/**/*",
+    "package.json"
+  ],
+  "mac": {
+    "target": "default"
+  },
+  "win": {
+    "target": "nsis"
+  },
+  "linux": {
+    "target": ["AppImage", "deb"]
+  }
+}
