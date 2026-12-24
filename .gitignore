@@ -21,6 +21,9 @@ requirements.txt
 Thumbs.db
 *.swp
 
+# Local workflow runtime (Herdr agent prompts / worktrees)
+.sandcastle/
+
 # Env
 .env
 .env.local
