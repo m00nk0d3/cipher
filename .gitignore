@@ -28,3 +28,6 @@ Thumbs.db
 # Test artifacts
 coverage/
 test-results/
+
+# electron-vite compiles .ts -> .js in-place in src/
+src/**/*.js
