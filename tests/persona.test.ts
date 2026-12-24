@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { persona } from '../persona/persona'
+import { persona } from '../src/persona/persona'
 
 describe('persona', () => {
   it('is defined', () => {
